@@ -1,0 +1,34 @@
+{
+  "name": "hfapi",
+  "version": "0.0.1",
+  "private": true,
+  "description": "CLI for the Higgsfield pay-as-you-go API: list models, price a request, generate, wait and download.",
+  "license": "MIT",
+  "author": "shbernal",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shbernal/hfapi.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "compile": "scripts/compile.sh",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint --type-aware",
+    "format": "oxfmt .",
+    "format:check": "oxfmt --check .",
+    "prose": "charcheck"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "charcheck": "^0.4.1",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "typescript": "^7"
+  },
+  "engines": {
+    "bun": ">=1.4"
+  },
+  "packageManager": "bun@1.4.5"
+}
